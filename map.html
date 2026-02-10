@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Location | HMS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffafcc, #bde0fe);
+        }
+        header {
+            background: linear-gradient(to right, #0077b6, #00b4d8);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .map-box {
+            margin: 40px auto;
+            width: 90%;
+            max-width: 900px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            border: 6px solid white;
+        }
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 20px;
+            color: #0077b6;
+            font-weight: bold;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hospital Location</h1>
+    <p>Find us on Google Maps</p>
+</header>
+
+<div class="map-box">
+    <iframe
+        src="https://www.google.com/maps?q=Chennai%20Tamil%20Nadu&output=embed"
+        width="100%"
+        height="400"
+        style="border:0;"
+        allowfullscreen
+        loading="lazy">
+    </iframe>
+</div>
+
+<a href="home.html">⬅ Back to Home Page</a>
+
+</body>
+</html>
